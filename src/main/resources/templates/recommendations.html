@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommendations</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script defer th:src="@{/js/particles.js}"></script>
+</head>
+<body>
+<div class="bg-blobs"></div>
+<div id="particle-layer"></div>
+
+<header class="topbar">
+    <h1>Recipe Recommender</h1>
+</header>
+
+<main class="container">
+    <section class="card">
+        <a class="back-link" href="/">&larr; Back to home</a>
+        <h2 th:text="${title}"></h2>
+        <p th:if="${firstUser != null}" class="hint"
+           th:text="${'Using first user: ' + firstUser.name + ' ' + firstUser.surname + ' | ' + firstUser.cookingSkillLevel + ' | ' + firstUser.preferredCuisine}"></p>
+
+        <div th:if="${#lists.isEmpty(recipes)}" class="empty">No matching recipes found.</div>
+
+        <div class="table-wrap" th:if="${!#lists.isEmpty(recipes)}">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Cuisine Types</th>
+                    <th>Difficulty</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="r : ${recipes}">
+                    <td th:text="${r.id}"></td>
+                    <td th:text="${r.title}"></td>
+                    <td th:text="${r.cuisineOne + ', ' + r.cuisineTwo}"></td>
+                    <td th:text="${r.difficulty}"></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    SEWEB HW1 &mdash; Bilciurescu Gabriel &amp; Iubitu Mara
+</footer>
+</body>
+</html>

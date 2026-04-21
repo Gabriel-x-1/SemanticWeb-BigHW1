@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<appData>
+        
+    <recipes>
+                
+        <recipe id="r1">
+                        
+            <title>Creamy pumpkin pasta</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Italian</cuisine>
+                                
+                <cuisine>Mediterranean</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r2">
+                        
+            <title>Sausage, mustard &amp; apple hash</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>British</cuisine>
+                                
+                <cuisine>American</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r3">
+                        
+            <title>Mushroom stroganoff</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>French</cuisine>
+                                
+                <cuisine>British</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r4">
+                        
+            <title>Butternut squash &amp; white bean tagliatelle</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Italian</cuisine>
+                                
+                <cuisine>Mexican</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r5">
+                        
+            <title>Beetroot &amp; feta pasta</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Mediterranean</cuisine>
+                                
+                <cuisine>Italian</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r6">
+                        
+            <title>Pork &amp; apple burgers</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>American</cuisine>
+                                
+                <cuisine>British</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r7">
+                        
+            <title>Mushroom soup</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>French</cuisine>
+                                
+                <cuisine>British</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r8">
+                        
+            <title>Squash &amp; halloumi flatbreads with sweet chilli beetroot jam</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Mediterranean</cuisine>
+                                
+                <cuisine>MiddleEastern</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Advanced</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r9">
+                        
+            <title>Simple squash risotto</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Italian</cuisine>
+                                
+                <cuisine>French</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r10">
+                        
+            <title>Creamy beans</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Mediterranean</cuisine>
+                                
+                <cuisine>Mexican</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r11">
+                        
+            <title>Slow cooker spiced root &amp; lentil casserole</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Indian</cuisine>
+                                
+                <cuisine>MiddleEastern</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Advanced</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r12">
+                        
+            <title>Squash &amp; spinach fusilli with pecans</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Italian</cuisine>
+                                
+                <cuisine>Mediterranean</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r13">
+                        
+            <title>Easy vegetable curry</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Indian</cuisine>
+                                
+                <cuisine>Asian</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r14">
+                        
+            <title>Sausage &amp; butternut squash shells</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Italian</cuisine>
+                                
+                <cuisine>British</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r15">
+                        
+            <title>Autumn vegetable soup with cheesy toasts</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>French</cuisine>
+                                
+                <cuisine>British</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r16">
+                        
+            <title>Mushroom &amp; sausage pasta</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Italian</cuisine>
+                                
+                <cuisine>American</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r17">
+                        
+            <title>Creamy pumpkin &amp; lentil soup</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>MiddleEastern</cuisine>
+                                
+                <cuisine>Indian</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r18">
+                        
+            <title>Curried parsnip soup</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Indian</cuisine>
+                                
+                <cuisine>British</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r19">
+                        
+            <title>Red onion gravy</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>British</cuisine>
+                                
+                <cuisine>French</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r20">
+                        
+            <title>Butternut squash pilaf</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>MiddleEastern</cuisine>
+                                
+                <cuisine>Asian</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r21">
+                        
+            <title>Sausage &amp; maple swede traybake</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>British</cuisine>
+                                
+                <cuisine>American</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r22">
+                        
+            <title>Cauliflower mac &amp; cheese</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>American</cuisine>
+                                
+                <cuisine>British</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Beginner</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r23">
+                        
+            <title>Mustardy pork &amp; apples</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>British</cuisine>
+                                
+                <cuisine>French</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r24">
+                        
+            <title>Confit tomatoes with creamy beans</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Mediterranean</cuisine>
+                                
+                <cuisine>Italian</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Advanced</difficulty>
+                    
+        </recipe>
+                
+        <recipe id="r25">
+                        
+            <title>Sarmale cu mamaliga</title>
+                        
+            <cuisineTypes>
+                                
+                <cuisine>Romanian</cuisine>
+                                
+                <cuisine>Romanian</cuisine>
+                            
+            </cuisineTypes>
+                        
+            <difficulty>Intermediate</difficulty>
+                    
+        </recipe>
+            
+    </recipes>
+        
+    <users>
+                
+        <user id="u1">
+                        
+            <name>Mara</name>
+                        
+            <surname>Popescu</surname>
+                        
+            <cookingSkillLevel>Intermediate</cookingSkillLevel>
+                        
+            <preferredCuisine>Italian</preferredCuisine>
+                    
+        </user>
+                
+        <user id="u2">
+                        
+            <name>Emma</name>
+                        
+            <surname>Popa</surname>
+                        
+            <cookingSkillLevel>Advanced</cookingSkillLevel>
+                        
+            <preferredCuisine>Asian</preferredCuisine>
+                    
+        </user>
+                
+        <user id="u3">
+                        
+            <name>Ana</name>
+                        
+            <surname>Ionescu</surname>
+                        
+            <cookingSkillLevel>Beginner</cookingSkillLevel>
+                        
+            <preferredCuisine>Italian</preferredCuisine>
+                    
+        </user>
+            
+        <user id="u4">
+            <name>Gabi</name>
+            <surname>Prunariu</surname>
+            <cookingSkillLevel>Beginner</cookingSkillLevel>
+            <preferredCuisine>MiddleEastern</preferredCuisine>
+        </user>
+    </users>
+    
+</appData>

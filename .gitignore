@@ -1,0 +1,8 @@
+target/
+*.class
+*.jar
+*.log
+.idea/
+*.iml
+.DS_Store
+tools/apache-maven-3.9.9-bin.zip

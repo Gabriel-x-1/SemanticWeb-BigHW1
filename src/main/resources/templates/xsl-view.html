@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XSL View</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script defer th:src="@{/js/particles.js}"></script>
+</head>
+<body>
+<div class="bg-blobs"></div>
+<div id="particle-layer"></div>
+
+<header class="topbar">
+    <h1>Recipe Recommender</h1>
+</header>
+
+<main class="container">
+    <section class="card">
+        <a class="back-link" href="/">&larr; Back to home</a>
+        <h2>XSL Rendered Recipes</h2>
+
+        <form method="get" action="/xsl-view" class="inline-form">
+            <label for="userId">Select user</label>
+            <select id="userId" name="userId">
+                <option th:each="u : ${users}"
+                        th:value="${u.id}"
+                        th:text="${u.name + ' ' + u.surname + ' (' + u.cookingSkillLevel + ')'}"
+                        th:selected="${u.id == selectedUserId}"></option>
+            </select>
+            <button class="btn" type="submit">Render XSL</button>
+        </form>
+
+        <div th:utext="${xslHtml}"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    SEWEB HW1 &mdash; Bilciurescu Gabriel &amp; Iubitu Mara
+</footer>
+</body>
+</html>

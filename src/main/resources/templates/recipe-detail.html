@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Details</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script defer th:src="@{/js/particles.js}"></script>
+</head>
+<body>
+<div class="bg-blobs"></div>
+<div id="particle-layer"></div>
+
+<header class="topbar">
+    <h1>Recipe Recommender</h1>
+</header>
+
+<main class="container">
+    <section class="card">
+        <a class="back-link" href="/">&larr; Back to home</a>
+        <h2>Recipe Details</h2>
+
+        <div th:if="${recipe == null}" class="empty">Recipe not found.</div>
+
+        <div th:if="${recipe != null}" class="detail-grid">
+            <div><strong>ID</strong> <span th:text="${recipe.id}"></span></div>
+            <div><strong>Title</strong> <span th:text="${recipe.title}"></span></div>
+            <div><strong>Cuisine Type 1</strong> <span th:text="${recipe.cuisineOne}"></span></div>
+            <div><strong>Cuisine Type 2</strong> <span th:text="${recipe.cuisineTwo}"></span></div>
+            <div><strong>Difficulty</strong> <span th:text="${recipe.difficulty}"></span></div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    SEWEB HW1 &mdash; Bilciurescu Gabriel &amp; Iubitu Mara
+</footer>
+</body>
+</html>

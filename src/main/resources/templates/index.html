@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Recommender</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script defer th:src="@{/js/particles.js}"></script>
+</head>
+<body>
+<div class="bg-blobs"></div>
+<div id="particle-layer"></div>
+
+<header class="topbar">
+    <h1>Recipe Recommender</h1>
+    <p>XML + XSD + XPath + XSL homework app</p>
+</header>
+
+<main class="container">
+    <!-- Quick Actions -->
+    <section class="card">
+        <h2>Quick Actions</h2>
+        <div class="action-grid">
+            <a class="btn" href="/recommendations/skill">Recommend By Skill</a>
+            <a class="btn" href="/recommendations/skill-cuisine">Recommend By Skill + Cuisine</a>
+            <a class="btn" href="/recipes/cuisine">Filter By Cuisine</a>
+            <a class="btn" href="/xsl-view">XSL Recipe View</a>
+        </div>
+        <p th:if="${successMessage}" class="success" th:text="${successMessage}"></p>
+    </section>
+
+    <!-- Forms: Add Recipe + Add User -->
+    <section class="card two-col">
+        <div>
+            <h2>Add Recipe</h2>
+            <form th:action="@{/recipes}" method="post" th:object="${recipeForm}">
+                <label>Title</label>
+                <input type="text" th:field="*{title}" placeholder="e.g. Spaghetti Carbonara">
+                <small class="error" th:if="${#fields.hasErrors('title')}" th:errors="*{title}"></small>
+
+                <label>Cuisine Type 1</label>
+                <input type="text" th:field="*{cuisineOne}" placeholder="e.g. Italian">
+                <small class="error" th:if="${#fields.hasErrors('cuisineOne')}" th:errors="*{cuisineOne}"></small>
+
+                <label>Cuisine Type 2</label>
+                <input type="text" th:field="*{cuisineTwo}" placeholder="e.g. Mediterranean">
+                <small class="error" th:if="${#fields.hasErrors('cuisineTwo')}" th:errors="*{cuisineTwo}"></small>
+
+                <label>Difficulty</label>
+                <select th:field="*{difficulty}">
+                    <option value="">Select difficulty</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+                <small class="error" th:if="${#fields.hasErrors('difficulty')}" th:errors="*{difficulty}"></small>
+
+                <button class="btn" type="submit">Save Recipe</button>
+            </form>
+        </div>
+
+        <div>
+            <h2>Add User</h2>
+            <form th:action="@{/users}" method="post" th:object="${userForm}">
+                <label>Name</label>
+                <input type="text" th:field="*{name}" placeholder="First name">
+                <small class="error" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></small>
+
+                <label>Surname</label>
+                <input type="text" th:field="*{surname}" placeholder="Last name">
+                <small class="error" th:if="${#fields.hasErrors('surname')}" th:errors="*{surname}"></small>
+
+                <label>Cooking Skill Level</label>
+                <select th:field="*{cookingSkillLevel}">
+                    <option value="">Select skill</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+                <small class="error" th:if="${#fields.hasErrors('cookingSkillLevel')}" th:errors="*{cookingSkillLevel}"></small>
+
+                <label>Preferred Cuisine</label>
+                <select th:field="*{preferredCuisine}">
+                    <option value="">Select cuisine</option>
+                    <option th:each="c : ${cuisineOptions}" th:value="${c}" th:text="${c}"></option>
+                </select>
+                <small class="error" th:if="${#fields.hasErrors('preferredCuisine')}" th:errors="*{preferredCuisine}"></small>
+
+                <button class="btn" type="submit">Save User</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Current Users -->
+    <section class="card">
+        <h2>Current Users</h2>
+        <div class="chips">
+            <div class="chip" th:each="u : ${users}">
+                <strong th:text="${u.name + ' ' + u.surname}"></strong>
+                <span th:text="${u.cookingSkillLevel + ' | ' + u.preferredCuisine}"></span>
+            </div>
+        </div>
+        <p class="hint" th:if="${firstUser != null}">
+            First user for requirements 6 &amp; 7:
+            <strong th:text="${firstUser.name + ' ' + firstUser.surname}"></strong>
+        </p>
+    </section>
+
+    <!-- All Recipes Table -->
+    <section class="card">
+        <h2>All Recipes</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Cuisine 1</th>
+                    <th>Cuisine 2</th>
+                    <th>Difficulty</th>
+                    <th>Details</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="r : ${recipes}">
+                    <td th:text="${r.id}"></td>
+                    <td th:text="${r.title}"></td>
+                    <td th:text="${r.cuisineOne}"></td>
+                    <td th:text="${r.cuisineTwo}"></td>
+                    <td th:text="${r.difficulty}"></td>
+                    <td><a class="mini-link" th:href="@{'/recipes/' + ${r.id}}">View</a></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    SEWEB HW1 &mdash; Bilciurescu Gabriel &amp; Iubitu Mara
+</footer>
+</body>
+</html>
